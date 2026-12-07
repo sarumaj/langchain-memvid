@@ -38,7 +38,7 @@ test = [
 docs = [
     "sphinx<9.2.1", # compatible with myst-parser 4.0.1
     "sphinx-rtd-theme==3.1.0",
-    "sphinx-autodoc-typehints<3.17.8", # compatible with Sphinx <9
+    "sphinx-autodoc-typehints<3.17.9", # compatible with Sphinx <9
     "myst-parser==4.0.1",
     "tomli==2.5.0"
 ]
