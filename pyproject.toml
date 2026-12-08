@@ -19,7 +19,7 @@ classifiers = [
     "Operating System :: OS Independent"
 ]
 dependencies = [
-    "faiss-cpu==1.16.0",
+    "faiss-cpu==1.16.1",
     "langchain-core==1.6.13",
     "nest_asyncio==1.6.0",
     "qrcode[pil]==8.2",
