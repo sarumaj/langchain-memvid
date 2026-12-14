@@ -6,6 +6,18 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.1.14 - 2026-12-14
+
+### Dependencies
+
+- update dependency sphinx-autodoc-typehints to <3.17.11
+- update dependency langchain-core to v1.9.1
+- update dependency myst-parser to v5
+- update dependency faiss-cpu to v1.16.1
+- update all non-major dependencies
+- update dependency opencv-contrib-python to v5
+- update dependency sphinx to v9
+
 ## 0.1.13 - 2026-11-23
 
 ### Dependencies
