@@ -6,6 +6,15 @@ Unreleased section.
 
 ## Unreleased
 
+## 0.1.15 - 2026-12-21
+
+### Dependencies
+
+- update dependency qrcode to v8.3.1
+- update all patch dependencies
+- update dependency tqdm to v4.70.2
+- update dependency sphinx-autodoc-typehints to <3.17.13
+
 ## 0.1.14 - 2026-12-14
 
 ### Dependencies
