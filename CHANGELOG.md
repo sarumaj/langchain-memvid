@@ -4,7 +4,15 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+<!-- markdownlint-disable MD013 -->
+
 ## Unreleased
+
+## 0.1.16 - 2026-12-28
+
+### Dependencies
+
+- update dependency sphinx-autodoc-typehints to <3.17.14
 
 ## 0.1.15 - 2026-12-21
 
